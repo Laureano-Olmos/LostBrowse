@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LostGPT</title>
+    <style>
+        body {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        header img {
+            height: 40px;
+            width: auto;
+        }
+
+        .search-box {
+            margin-bottom: 40px;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            width: 400px;
+            border: none;
+            border-radius: 20px;
+            outline: none;
+            background-color: #2a2a2a;
+            color: #e0e0e0;
+        }
+
+        .links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .links a {
+            color: #e0e0e0;
+            text-decoration: none;
+            padding: 8px 12px;
+            background-color: #333;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        .links a:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LostGPT</h1>
+        <img src="logo.png" alt="Logo">
+    </header>
+
+    <div class="search-box">
+        <form action="https://www.google.com/search" method="get">
+            <input type="text" name="q" placeholder="Buscar en Google...">
+        </form>
+    </div>
+
+    <div class="links">
+        <a href="https://twitch.tv">Twitch</a>
+        <a href="https://youtube.com">YouTube</a>
+        <a href="https://unvale.io">Unvale</a>
+        <a href="https://artfight.net">Art Fight</a>
+        <a href="https://optijuegos.net">OptiProjects</a>
+        <a href="https://store.steampowered.com">Steam</a>
+        <a href="https://itch.io">Itch.io</a>
+        <a href="https://www.pcgamer.com">PC Gamer</a>
+        <a href="https://www.deviantart.com">DeviantArt</a>
+        <a href="https://www.pixiv.net">Pixiv</a>
+    </div>
+
+</body>
+</html>
+
